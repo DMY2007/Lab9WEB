@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Класи для різних тегів</title>
+    <style>
+        .section-title {
+            color: navy;
+            font-family: Arial, sans-serif;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .main-text {
+            color: black;
+            font-family: Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.5;
+        }
+        .note {
+            color: darkgreen;
+            font-size: 16px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Як створюється вебсторінка</h1>
+
+    <h2 class="section-title">Структура в HTML</h2>
+    <p class="main-text">HTML визначає структуру сторінки. Заголовки ділять текст на розділи, абзаци пояснюють тему, а посилання ведуть до інших сторінок або частин документа.</p>
+    <p class="note">Примітка. Назву вкладки браузера задає тег title.</p>
+
+    <div class="section-title" role="heading" aria-level="2">Оформлення в CSS</div>
+    <div class="main-text">CSS задає кольори, шрифти й відступи. Один клас можна застосувати до кількох елементів, щоб оформити їх однаково.</div>
+    <p><span class="note">Примітка. Щоб застосувати клас, його назву записують в атрибуті class.</span></p>
+</body>
+</html>
